@@ -1,3 +1,6 @@
 /.env
 agent/
 ChatBot/
+__pycache__/
+*.pyc
+.langgraph_api/
