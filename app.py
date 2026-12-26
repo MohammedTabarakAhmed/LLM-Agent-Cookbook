@@ -319,11 +319,19 @@ def run_agent(question: str, session_state: Any) -> tuple[str, list[dict[str, An
 
 
 def configure_page() -> None:
-    st.set_page_config(layout="centered", page_title="LLM Agent Cookbook Demo", page_icon="🧩")
+    st.set_page_config(layout="centered", page_title="LLM Agent Cookbook Demo")
     st.markdown(
         """
         <style>
-        .block-container { max-width: 720px; padding-top: 2rem; padding-bottom: 3rem; }
+        .block-container { max-width: 720px; padding-top: 1.5rem; padding-bottom: 3rem; }
+        h1 { font-size: 2rem !important; line-height: 1.15; }
+        h2, h3 { font-size: 1.25rem !important; }
+        [data-testid="stChatMessage"] { border: 1px solid #EDEBE4; border-radius: 10px; margin-bottom: 0.75rem; }
+        [data-testid="stChatMessage"] p { line-height: 1.55; }
+        @media (max-width: 640px) {
+          .block-container { padding-left: 1rem; padding-right: 1rem; }
+          [data-testid="stChatMessage"] { padding: 0.75rem; }
+        }
         .demo-footer { color: #59606d; text-align: center; padding-top: 2rem; border-top: 1px solid #d7d4cc; }
         div[data-testid="stButton"] button { border-radius: 8px; min-height: 2.5rem; }
         </style>
