@@ -79,7 +79,7 @@ Allocate at least 8 GB to Docker; 16 GB or more is safer. If `make up` reports h
 - `itms.violation.points-warning` fires at 12/18 points,
 - `itms.violation.licence-suspended` fires at 24 points.
 
-The Java build passed, but this environment stopped the Docker startup during service health startup due local resource/time constraints. ITMS remains unpushed.
+The Java build passed and ITMS is pushed, but this environment stopped the Docker startup during service health startup due local resource/time constraints. The Docker runtime remains unverified.
 
 **Decision:** default to recording the walkthrough video only after a successful runtime check; if you want a shorter setup video now, say so.
 
